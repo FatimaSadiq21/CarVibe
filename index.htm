@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CarVibe | Sports Cars in Style</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">CarVibe</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.htm">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Video Background -->
+  <section class="hero" id="hero">
+    <video autoplay muted loop class="hero-video">
+      <source src="/img/BUGATTI CHIRON Pur Sport_ ‘C’ the Drift.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Unleash Speed. Redefine Power.</h1>
+      <p>Explore the elegance and thrill of high-performance sports cars.</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+  </section>
+
+  <!-- About + Gallery Section -->
+  <section class="about-gallery" id="about">
+    <div class="about-content" data-aos="fade-right">
+      <h2>About CarVibe</h2>
+      <p>CarVibe is your destination for luxury sports cars that blend design, innovation, and performance. Discover the thrill of automotive excellence.</p>
+    </div>
+
+    <div class="gallery" id="gallery" data-aos="fade-left">
+      <img src="/img/download.jpg" alt="Sports Car 1" />
+      <img src="/img/download (1).jpg" alt="Sports Car 2" />
+      <img src="/img/download2.jpg" alt="Sports Car 3" />
+      <img src="/img/download 3.jpg" alt="Sports Car 4" />
+    </div>
+  </section>
+
+  <!-- Services Section -->
+<section class="services" id="services">
+  <h2 data-aos="fade-up">Our Services</h2>
+  <div class="service-cards" data-aos="fade-up">
+    <div class="card">
+      <img src="img/img 1.jpg" alt="">
+      <i class="fas fa-tools"></i>
+      <h3>Customization</h3>
+      <p>Tailor your sports car’s design, color, interior and features to match your style.</p>
+    </div>
+    <div class="card">
+      <img src="img/img 2.jpg" alt="">
+      <i class="fas fa-car-side"></i>
+      <h3>Test Drives</h3>
+      <p>Experience the thrill. Book a high-speed test drive at your nearest showroom.</p>
+    </div>
+    <div class="card">
+      <img src="img/img 3.jpg" alt="">
+      <i class="fas fa-spray-can"></i>
+      <h3>Detailing</h3>
+      <p>Premium washing, polishing, and ceramic coating to protect your car’s shine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Preview Section -->
+<section class="blog" id="blog">
+  <h2 data-aos="fade-up">Latest from Our Blog</h2>
+  <div class="blog-cards" data-aos="fade-up">
+    <div class="blog-card">
+      <img src="img/images.jpg" alt="Blog 1" />
+      <h3>The Rise of Electric Sports Cars</h3>
+      <p>Discover how electric engines are redefining speed and luxury...</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+    <div class="blog-card">
+      <img src="/img/images (1).jpg" alt="Blog 2" />
+      <h3>Top 5 Cars of 2025</h3>
+      <p>Here are our top picks for the most powerful and stylish sports cars this year.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+    <div class="blog-card">
+      <img src="/img/images (2).jpg" alt="Blog 3" />
+      <h3>Paint Protection Tips</h3>
+      <p>How to keep your car’s royal shine for years with ceramic coating and waxing.</p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <h2 data-aos="fade-up">Get in Touch</h2>
+  <div class="contact-box" data-aos="fade-up">
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <p><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</p>
+      <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+      <p><i class="fas fa-envelope"></i> contact@carvibe.com</p>
+      <iframe src="https://maps.google.com/maps?q=lahore&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h3>CarVibe</h3>
+        <p>Where power meets elegance. Experience luxury sports cars like never before.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#services">Services</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CarVibe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="js/app.js"></script>
+</body>
+</html>
